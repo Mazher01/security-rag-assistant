@@ -1,0 +1,7 @@
+.env
+data/vector_store.pkl
+data/documents/*.pdf
+__pycache__/
+*.pyc
+venv/
+.streamlit/
